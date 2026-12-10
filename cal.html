@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="calculator">
+
+        <div class="calculator-header">
+            <h2>Calculator</h2>
+            <p>Simple & Smart</p>
+        </div>
+
+        <div class="display">
+    <input
+        type="text"
+        id="previous-value"
+        placeholder=""
+        readonly
+    >
+
+    <input
+        type="text"
+        id="current-value"
+        value="0"
+        readonly
+    >
+</div>
+
+        <div class="buttons">
+
+    <button class="btn utility" id="clear">AC</button>
+    <button class="btn utility" id="delete">DEL</button>
+    <button class="btn utility" id="percent" value="%">%</button>
+    <button class="btn operator" id="divide" value="/">÷</button>
+
+    <button class="btn number" id="seven">7</button>
+    <button class="btn number" id="eight">8</button>
+    <button class="btn number" id="nine">9</button>
+    <button class="btn operator" id="multiply" value="*">×</button>
+
+    <button class="btn number" id="four">4</button>
+    <button class="btn number" id="five">5</button>
+    <button class="btn number" id="six">6</button>
+    <button class="btn operator" id="subtract" value="-">−</button>
+
+    <button class="btn number" id="one">1</button>
+    <button class="btn number" id="two">2</button>
+    <button class="btn number" id="three">3</button>
+    <button class="btn operator" id="add">+</button>
+
+    <button class="btn utility" id="sign">+/-</button>
+    <button class="btn number" id="zero">0</button>
+    <button class="btn number" id="decimal">.</button>
+    <button class="btn equal" id="calculate">=</button>
+
+</div>
+
+        <div class="history-section">
+            <h3>Calculation History</h3>
+            <ul id="history-list">
+                <!-- JavaScript will add history here -->
+            </ul>
+        </div>
+
+    </div>
+
+</body>
+</html>
